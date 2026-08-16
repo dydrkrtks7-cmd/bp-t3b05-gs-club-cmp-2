@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sangam-shirts-note.go-apgujeong-nrb.xyz/sitemap.xml
+Sitemap: https://sangam-shirts-note.go-apgujeong-nrb.xyz/sitemap-pages.xml
